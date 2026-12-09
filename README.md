@@ -1,4 +1,4 @@
-# Java Spring Boot Task Manager API
+# Day-8 Java Spring Boot Task Manager API
 
 ## Project Overview
 This project is a simple REST API-based Task Manager developed using Java and Spring Boot. It allows users to create, view, update, and delete tasks using HTTP requests.
