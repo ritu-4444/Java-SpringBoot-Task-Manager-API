@@ -1,0 +1,138 @@
+# Day-8 Java Spring Boot Task Manager API
+
+## Project Overview
+This project is a simple REST API-based Task Manager developed using Java and Spring Boot. It allows users to create, view, update, and delete tasks using HTTP requests.
+
+## Technologies Used
+- Java 21
+- Spring Boot
+- Maven
+- REST API
+- JSON
+
+## Features
+- Create a new task.
+- View all tasks.
+- View a task by its ID.
+- Update an existing task.
+- Delete a task.
+- Automatically assign unique IDs to tasks.
+- Set the default task status to `TODO`.
+
+## API Endpoints
+
+| HTTP Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/hello` | Test the API |
+| GET | `/api/tasks` | Retrieve all tasks |
+| GET | `/api/tasks/{id}` | Retrieve a task by ID |
+| POST | `/api/tasks` | Create a new task |
+| PUT | `/api/tasks/{id}` | Update a task |
+| DELETE | `/api/tasks/{id}` | Delete a task |
+
+## Sample JSON Request
+
+```json
+{
+  "title": "Complete Java project",
+  "status": "TODO"
+}
+```
+
+## How to Run the Project
+
+1. Clone this repository.
+2. Open the project folder in VS Code.
+3. Run the following command in the terminal:
+
+```bash
+./mvnw spring-boot:run
+```
+
+For Windows, use:
+
+```powershell
+.\mvnw.cmd spring-boot:run
+```
+
+4. The application runs at:
+
+`http://localhost:8080`
+
+## Learning Outcomes
+- Understanding REST API development.
+- Working with Spring Boot controllers.
+- Implementing GET, POST, PUT, and DELETE operations.
+- Handling JSON requests and responses.
+- Testing API endpoints.
+
+
+
+---
+
+# Day 9: Task Manager REST API with Spring Data JPA
+
+## Project Overview
+
+Upgraded the Day 8 Task Manager REST API by replacing in-memory storage with database storage using Spring Data JPA and H2 Database.
+
+The application allows users to create, view, update and delete tasks while storing task information permanently.
+
+## Tech Stack
+
+- Java
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- H2 Database
+- Maven
+
+## Architecture
+
+- **Task Entity:** Represents task details in the database.
+- **TaskRepository:** Performs database operations using JpaRepository.
+- **TaskService:** Handles business logic.
+- **TaskController:** Handles HTTP requests and responses.
+- **ApiExceptionHandler:** Handles validation and application errors.
+
+## Features Implemented
+
+- Create new tasks.
+- Retrieve all tasks.
+- Retrieve tasks by ID.
+- Update existing tasks.
+- Delete tasks.
+- Store task data using H2 Database.
+- Validate task titles using `@NotBlank`.
+- Handle invalid requests with HTTP 400.
+- Handle missing tasks with HTTP 404.
+- Preserve data after application restart.
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/tasks` | Get all tasks |
+| GET | `/api/tasks/{id}` | Get task by ID |
+| POST | `/api/tasks` | Create a task |
+| PUT | `/api/tasks/{id}` | Update a task |
+| DELETE | `/api/tasks/{id}` | Delete a task |
+
+## Database Configuration
+
+- Database: H2
+- Storage: File-based database
+- H2 Console: `http://localhost:8080/h2-console`
+- JDBC URL: `jdbc:h2:file:./data/tasksdb`
+
+## Testing and Verification
+
+- Tested all CRUD operations.
+- Verified input validation.
+- Tested 400 Bad Request and 404 Not Found responses.
+- Restarted the application and verified that saved tasks remained available.
+- Checked database records using the H2 Console.
+
+## Day 9 Outcome
+
+Successfully integrated Spring Data JPA and H2 Database into the Task Manager REST API with persistent storage, layered architecture, validation and error handling.
