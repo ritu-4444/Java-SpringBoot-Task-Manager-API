@@ -1,5 +1,7 @@
 # Day-8 Java Spring Boot Task Manager API
 
+[![Java CI](https://github.com/ritu-4444/Java-SpringBoot-Task-Manager-API/actions/workflows/maven.yml/badge.svg)](https://github.com/ritu-4444/Java-SpringBoot-Task-Manager-API/actions/workflows/maven.yml)
+
 ## Project Overview
 This project is a simple REST API-based Task Manager developed using Java and Spring Boot. It allows users to create, view, update, and delete tasks using HTTP requests.
 
