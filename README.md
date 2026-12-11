@@ -136,3 +136,44 @@ The application allows users to create, view, update and delete tasks while stor
 ## Day 9 Outcome
 
 Successfully integrated Spring Data JPA and H2 Database into the Task Manager REST API with persistent storage, layered architecture, validation and error handling.
+
+
+
+## Day 10 – Testing & CI/CD
+
+### Overview
+Improved the Task Manager REST API by adding automated tests and setting up a GitHub Actions CI workflow.
+
+### Technologies Used
+- Java 21
+- Spring Boot
+- JUnit 5
+- Mockito
+- MockMvc
+- Maven
+- GitHub Actions
+
+### Testing
+Implemented automated tests to verify the application's functionality.
+
+- **TaskServiceTest:** Tests service-layer operations using JUnit 5 and Mockito.
+- **TaskControllerTest:** Tests REST API endpoints using MockMvc.
+- Verified API responses and HTTP status codes.
+- Tested CRUD operations.
+
+### Test Results
+- Total tests: 10
+- Failures: 0
+- Errors: 0
+- Skipped: 0
+- Build Status: SUCCESS
+
+### Continuous Integration (CI)
+Configured GitHub Actions to automatically build and test the project.
+
+- Added a Maven workflow in `.github/workflows/maven.yml`.
+- Automated testing through GitHub Actions.
+- Verified successful workflow execution.
+
+### Outcome
+Successfully implemented automated testing and CI using GitHub Actions, improving the reliability and maintainability of the Task Manager API.
