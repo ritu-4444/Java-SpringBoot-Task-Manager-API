@@ -179,3 +179,54 @@ Configured GitHub Actions to automatically build and test the project.
 
 ### Outcome
 Successfully implemented automated testing and CI using GitHub Actions, improving the reliability and maintainability of the Task Manager API.
+
+
+
+## Day 11 – Docker and Containerization
+
+### Overview
+Worked on containerizing the Java Spring Boot Task Manager API using Docker. Created a multi-stage Dockerfile to package the application into a Docker image.
+
+### Technologies Used
+- Java 21
+- Spring Boot
+- Maven
+- Docker
+- Eclipse Temurin
+
+### Work Completed
+- Created a `Dockerfile` in the project root.
+- Used a Maven build stage to package the Spring Boot application.
+- Used Eclipse Temurin 21 JRE for the runtime stage.
+- Configured the application to expose port `8080`.
+- Configured the container to run the application using the Java JAR file.
+
+### Dockerfile
+```dockerfile
+FROM maven:3.9-eclipse-temurin-21 AS build
+WORKDIR /app
+COPY pom.xml .
+COPY src ./src
+RUN mvn -B -DskipTests package
+
+FROM eclipse-temurin:21-jre
+WORKDIR /app
+COPY --from=build /app/target/taskmanager-0.0.1-SNAPSHOT.jar app.jar
+EXPOSE 8080
+ENTRYPOINT ["java", "-jar", "app.jar"]
+```
+
+### Build Verification
+Attempted to build the Docker image using:
+
+```bash
+docker build -t taskmanager-app .
+```
+
+The build was blocked by a Maven Central connection reset while downloading dependencies. The Dockerfile was created and added to the repository.
+
+### Key Learnings
+- Understood the basics of Docker and containerization.
+- Learned how multi-stage Docker builds work.
+- Understood the difference between build-time and runtime environments.
+- Learned how Dockerfiles define application images and container startup commands.
