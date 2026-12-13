@@ -5,7 +5,7 @@
 ## Project Overview
 This project is a simple REST API-based Task Manager developed using Java and Spring Boot. It allows users to create, view, update, and delete tasks using HTTP requests.
 
-## Technologies Used
+## Technologies Used 
 - Java 21
 - Spring Boot
 - Maven
