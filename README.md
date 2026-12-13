@@ -140,7 +140,6 @@ The application allows users to create, view, update and delete tasks while stor
 Successfully integrated Spring Data JPA and H2 Database into the Task Manager REST API with persistent storage, layered architecture, validation and error handling.
 
 
-
 ## Day 10 – Testing & CI/CD
 
 ### Overview
@@ -179,7 +178,6 @@ Configured GitHub Actions to automatically build and test the project.
 
 ### Outcome
 Successfully implemented automated testing and CI using GitHub Actions, improving the reliability and maintainability of the Task Manager API.
-
 
 
 ## Day 11 – Docker and Containerization
